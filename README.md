@@ -59,6 +59,21 @@ Install or update the [Cognitive Games module](https://github.com/domadordelvent
 
 Odoo automatically saves sessions with at least one completed round when you restart, change difficulty, or leave the game player. Results are linked to your signed-in account. Use **Results** and **Statistics** to review accuracy, scores, and response times. If an upload is interrupted, reopen the game in the same browser and with the same account to retry.
 
+![Game running inside Cognitive Games Play](screenshots/odoo/catalogue-release/play.png)
+
+*Play shows the original game running inside Odoo 18 Community.*
+
+![Odoo Results showing fictional game sessions](screenshots/odoo/catalogue-release/results.png)
+
+*Results lists fictional sessions and the metrics recorded by the game.*
+
+![Odoo Statistics showing score and average accuracy over time](screenshots/odoo/catalogue-release/statistics.png)
+
+*Statistics shows the native charts for score and average accuracy side by side.*
+
+<details>
+<summary>Earlier Odoo screenshots</summary>
+
 ![Semantic Discrimination running in Odoo Play](screenshots/odoo/play.png)
 
 *Play shows a Catalan question inside Odoo 18 Community.*
@@ -70,6 +85,8 @@ Odoo automatically saves sessions with at least one completed round when you res
 ![Odoo Statistics showing score and accuracy trends side by side](screenshots/odoo/statistics.png)
 
 *Statistics shows Odoo's Score and Accuracy charts side by side for the same fictional sessions.*
+
+</details>
 
 ## Results export
 
