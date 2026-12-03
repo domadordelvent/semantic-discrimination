@@ -2,6 +2,10 @@
 
 An odd-one-out word game built with **Godot 4.7.2** and **GDScript**. Find the one word that does not share the other three words’ meaning, category, or function. Use the game to practise semantic processing, vocabulary, categorization, verbal reasoning, and attention.
 
+## Video Demonstration
+
+[![Watch the Semantic Discrimination video demonstration on YouTube](https://img.youtube.com/vi/giV-ly4fXaY/hqdefault.jpg)](https://youtu.be/giV-ly4fXaY)
+
 ## Screenshots
 
 ![Four choices shown simultaneously at the Fàcil difficulty level.](screenshots/gameplay-01.png)
