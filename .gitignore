@@ -7,6 +7,9 @@ dist/
 export_credentials.cfg
 exported/
 
+# Local demonstration recordings
+/videos/
+
 # Local scores, sessions, and result exports
 user_data/
 results/
