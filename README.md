@@ -53,6 +53,12 @@ Import `project.godot` in the Godot Project Manager, then press **F5**. To run f
 godot --path .
 ```
 
+## Play in Odoo 18 Community
+
+Install or update the [Cognitive Games module](https://github.com/domadordelvent/odoo-cognitive-games), then open **Cognitive Games > Play** and select **Discriminació semàntica**. The browser build includes all 150 Catalan questions across the three difficulty levels and requires WebGL 2.
+
+Odoo automatically saves sessions with at least one completed round when you restart, change difficulty, or leave the game player. Results are linked to your signed-in account. Use **Results** and **Statistics** to review accuracy, scores, and response times. If an upload is interrupted, reopen the game in the same browser and with the same account to retry.
+
 ## Results export
 
 **Reiniciar** (Restart), changing difficulty, or closing the desktop window normally ends the session. A session must contain at least one completed round to be exported.
