@@ -53,11 +53,23 @@ Import `project.godot` in the Godot Project Manager, then press **F5**. To run f
 godot --path .
 ```
 
-## Play in Odoo 18 Community
+## Odoo Integration
 
 Install or update the [Cognitive Games module](https://github.com/domadordelvent/odoo-cognitive-games), then open **Cognitive Games > Play** and select **Discriminació semàntica**. The browser build includes all 150 Catalan questions across the three difficulty levels and requires WebGL 2.
 
 Odoo automatically saves sessions with at least one completed round when you restart, change difficulty, or leave the game player. Results are linked to your signed-in account. Use **Results** and **Statistics** to review accuracy, scores, and response times. If an upload is interrupted, reopen the game in the same browser and with the same account to retry.
+
+![Semantic Discrimination running in Odoo Play](screenshots/odoo/play.png)
+
+*Play shows a Catalan question inside Odoo 18 Community.*
+
+![Odoo Results for eight fictional Semantic Discrimination sessions](screenshots/odoo/results.png)
+
+*Results lists eight fictional sessions with difficulty, score, accuracy, and mean reaction time.*
+
+![Odoo Statistics showing score and accuracy trends side by side](screenshots/odoo/statistics.png)
+
+*Statistics shows Odoo's Score and Accuracy charts side by side for the same fictional sessions.*
 
 ## Results export
 
