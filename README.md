@@ -1,20 +1,29 @@
 # Discriminació semàntica
 
-An odd-one-out word game built with **Godot 4.7.2** and **GDScript**. Find the one word that does not share the other three words’ meaning, category, or function. Use the game to practise semantic processing, vocabulary, categorization, verbal reasoning, and attention.
+**v1.0.0 · Godot 4.7.2 · GDScript · MIT**
 
-## Video Demonstration
+Find the word that does not belong in a set of four Catalan words. The exercise presents equally sized cards and explains the answer after selection.
 
-[![Watch the Semantic Discrimination video demonstration on YouTube](https://img.youtube.com/vi/giV-ly4fXaY/hqdefault.jpg)](https://youtu.be/giV-ly4fXaY)
+| Start screen | Exercise |
+| --- | --- |
+| ![Discriminació semàntica start screen](screenshots/cover.png) | ![Discriminació semàntica exercise](screenshots/exercise.png) |
 
-## Screenshots
+This exercise is part of a modular cognitive training platform. It runs independently and integrates with [Cognitive Games for Odoo 18](https://github.com/domadordelvent/odoo-cognitive-games). It is not a clinical diagnostic instrument. No claim of clinical efficacy is made.
 
-![Four choices shown simultaneously at the Fàcil difficulty level.](screenshots/gameplay-01.png)
+## Quick start
 
-*Four choices shown simultaneously at the Fàcil difficulty level.*
+Import `project.godot` in Godot 4.7.2 and press **F5**. For a fresh checkout from a terminal, run the following commands in the repository root.
 
-![An Avançat question showing the solution and its explanation.](screenshots/gameplay-02.png)
+```sh
+godot --headless --editor --import
+godot --path .
+```
 
-*An Avançat question showing the solution and its explanation.*
+## Odoo integration
+
+Open **Cognitive Games → Play** in [18.0.8.0.0](https://github.com/domadordelvent/odoo-cognitive-games/releases/tag/18.0.8.0.0). The bundled Web export queues completed sessions for the signed-in user. **Results** retains the original JSON and **Statistics** supports longitudinal review. Retries reuse the session ID to prevent duplicates.
+
+![Discriminació semàntica running in Odoo](screenshots/odoo.png)
 
 ## How to play
 
@@ -53,41 +62,6 @@ Import `project.godot` in the Godot Project Manager, then press **F5**. To run f
 godot --path .
 ```
 
-## Odoo Integration
-
-Install or update the [Cognitive Games module](https://github.com/domadordelvent/odoo-cognitive-games), then open **Cognitive Games > Play** and select **Discriminació semàntica**. The browser build includes all 150 Catalan questions across the three difficulty levels and requires WebGL 2.
-
-Odoo automatically saves sessions with at least one completed round when you restart, change difficulty, or leave the game player. Results are linked to your signed-in account. Use **Results** and **Statistics** to review accuracy, scores, and response times. If an upload is interrupted, reopen the game in the same browser and with the same account to retry.
-
-![Game running inside Cognitive Games Play](screenshots/odoo/catalogue-release/play.png)
-
-*Play shows the original game running inside Odoo 18 Community.*
-
-![Odoo Results showing fictional game sessions](screenshots/odoo/catalogue-release/results.png)
-
-*Results lists fictional sessions and the metrics recorded by the game.*
-
-![Odoo Statistics showing score and average accuracy over time](screenshots/odoo/catalogue-release/statistics.png)
-
-*Statistics shows the native charts for score and average accuracy side by side.*
-
-<details>
-<summary>Earlier Odoo screenshots</summary>
-
-![Semantic Discrimination running in Odoo Play](screenshots/odoo/play.png)
-
-*Play shows a Catalan question inside Odoo 18 Community.*
-
-![Odoo Results for eight fictional Semantic Discrimination sessions](screenshots/odoo/results.png)
-
-*Results lists eight fictional sessions with difficulty, score, accuracy, and mean reaction time.*
-
-![Odoo Statistics showing score and accuracy trends side by side](screenshots/odoo/statistics.png)
-
-*Statistics shows Odoo's Score and Accuracy charts side by side for the same fictional sessions.*
-
-</details>
-
 ## Results export
 
 **Reiniciar** (Restart), changing difficulty, or closing the desktop window normally ends the session. A session must contain at least one completed round to be exported.
@@ -96,16 +70,12 @@ Desktop results are saved as individual UTF-8 JSON files in `user://cognitive-re
 
 The export includes question counts, accuracy, score, mean reaction time, population standard deviation, session duration, and difficulty. The timer starts on the first frame with all four choices and stops on selection. Reaction times and session duration are in milliseconds.
 
-In a standalone Web export, use **Baixa l’últim resultat** (Download the latest result) after restarting or changing difficulty. When the game is hosted through Cognitive Games Web, completed sessions appear in **Results**, where the site offers JSON export.
+In a standalone Web export, use **Baixa l’últim resultat** (Download the latest result) after restarting or changing difficulty.
 
 ## Catalan language support
 
 The game interface, instructions, vocabulary, and feedback are in Catalan. The bundled DejaVu Sans font and UTF-8 data preserve accented letters, the diaeresis, the cedilla, and the geminated L (`l·l`). The font license is included in `fonts/LICENSE.txt`.
 
-## Clinical disclaimer
-
-This game is intended for cognitive practice. It is not a validated clinical assessment tool and should not be used for diagnosis or clinical decision-making.
-
 ## License
 
-The project code is licensed under the [MIT License](LICENSE). The bundled DejaVu Sans font is distributed under its [third-party license](fonts/LICENSE.txt).
+The game is released under the [MIT License](LICENSE). DejaVu Sans retains its [font license](fonts/LICENSE.txt). See the [Godot license and third-party notices](https://godotengine.org/license/).

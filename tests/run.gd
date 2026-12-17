@@ -101,6 +101,8 @@ func run() -> void:
 	check(blocked.results.last_path.get_file() == pending_id + ".json", "Retry changed session ID")
 	var view = Scene.instantiate()
 	root.add_child(view)
+	check(view.cover.visible and not view.ready_for_answer and view.game.visible_us < 0, "Clock started before presentation")
+	view.cover.launch.pressed.emit()
 	await process_frame
 	await process_frame
 	var first: String = view.game.current.id
@@ -114,6 +116,8 @@ func run() -> void:
 	check(view.game.current.id != first and view.ready_for_answer, "Auto-advance failed")
 	view.difficulty.select(2)
 	view.difficulty.item_selected.emit(2)
+	check(view.cover.visible and not view.ready_for_answer and view.game.results.finished, "Summary did not stop input")
+	view.cover.launch.pressed.emit()
 	await process_frame
 	await process_frame
 	check(view.game.total() == 0 and view.game.difficulty == "Avançat", "Difficulty change failed")
@@ -123,6 +127,8 @@ func run() -> void:
 	view.sound_toggle.pressed.emit()
 	check(view.audio.muted and not view.audio.player.playing, "Mute failed")
 	view.restart.pressed.emit()
+	check(view.cover.visible and not view.ready_for_answer and view.game.results.finished, "Summary did not stop input")
+	view.cover.launch.pressed.emit()
 	await process_frame
 	await process_frame
 	check(view.game.total() == 0 and view.ready_for_answer and view.rankings.text.contains("10 (Fàcil)"), "Restart or leaderboard failed")

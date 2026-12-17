@@ -79,31 +79,37 @@ theme_override_font_sizes/font_size = 20
 text = "Puntuació  0     ·     Encerts  0     ·     Errors  0"
 horizontal_alignment = 1
 
-[node name="Respostes" type="VBoxContainer" parent="Centre/Contingut"]
+[node name="Respostes" type="GridContainer" parent="Centre/Contingut"]
 layout_mode = 2
-theme_override_constants/separation = 8
+columns = 2
+theme_override_constants/h_separation = 18
+theme_override_constants/v_separation = 18
 
 [node name="Resposta1" type="Button" parent="Centre/Contingut/Respostes"]
 layout_mode = 2
-custom_minimum_size = Vector2(0, 56)
+custom_minimum_size = Vector2(0, 122)
+size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 20
 autowrap_mode = 3
 
 [node name="Resposta2" type="Button" parent="Centre/Contingut/Respostes"]
 layout_mode = 2
-custom_minimum_size = Vector2(0, 56)
+custom_minimum_size = Vector2(0, 122)
+size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 20
 autowrap_mode = 3
 
 [node name="Resposta3" type="Button" parent="Centre/Contingut/Respostes"]
 layout_mode = 2
-custom_minimum_size = Vector2(0, 56)
+custom_minimum_size = Vector2(0, 122)
+size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 20
 autowrap_mode = 3
 
 [node name="Resposta4" type="Button" parent="Centre/Contingut/Respostes"]
 layout_mode = 2
-custom_minimum_size = Vector2(0, 56)
+custom_minimum_size = Vector2(0, 122)
+size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 20
 autowrap_mode = 3
 
